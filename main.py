@@ -1,19 +1,20 @@
-"""Day Six — a one-line entry from your suitcase.
+"""Still in the Coin Pocket — a one-line entry from your suitcase.
 
-One scene only: the suitcase has sat zipped shut by the door for six days
-since the trip, and today the owner came home carrying a brand-new
-toothbrush. That small purchase says everything — rather than open the
-suitcase and take out the toothbrush already inside, the owner simply
-replaced it. The abandonment is now official, and permanent.
+The suitcase is the only witness. It came home carrying the evidence
+nobody at home has seen yet: a wedding ring that spent the trip off
+its owner's finger, zipped into the little coin pocket alongside the
+hotel key. Two small objects, one whole story, and the suitcase is
+the one who has to say it out loud.
 
-The day count makes the neglect concrete, the toothbrush is the single
-specific detail, and the reversal lands in the final words. Deadpan,
-quietly hurt, no explanation.
+Deadpan, specific, and the sting is in what the pairing implies —
+no explanation, because the suitcase does not need to explain.
+Everyone else gets the holiday story; the suitcase gets the truth,
+and it has been carrying it home in the smallest pocket it has.
 """
 
 import os
 
-ENTRY = "Day six, still zipped shut, and you just came home with a new toothbrush."
+ENTRY = "Your wedding ring is still in my coin pocket, zipped in with the hotel key."
 
 assert 1 <= len(ENTRY) <= 160, f"entry length {len(ENTRY)} outside 1..160"
 assert "\n" not in ENTRY and "\r" not in ENTRY, "entry must be a single line"
